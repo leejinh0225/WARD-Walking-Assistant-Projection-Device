@@ -113,8 +113,8 @@ flowchart TD
 1차 시제품은 윤곽선 영상을 약 2.22배 확대하고 아래로 내려 손으로 맞췄다. 바닥에 놓은 상자로 맞추면 평지에서는 그럴듯했지만, 내려가는 계단처럼 바닥이 멀어지는 곳에서는 선이 크게 어긋났다.
 
 <p align="center">
-  <img src="docs/images/report_fig92_aligned.jpg" width="300" alt="1차 시제품에서 위치가 맞은 예">
-  <img src="docs/images/report_fig93_misaligned.jpg" width="300" alt="1차 시제품에서 하향식 계단에서 위치가 어긋난 예">
+  <img src="docs/images/report_fig92_aligned.jpg" height="420" alt="1차 시제품에서 위치가 맞은 예">
+  <img src="docs/images/report_fig93_misaligned.jpg" height="420" alt="1차 시제품에서 하향식 계단에서 위치가 어긋난 예">
   <br><sub>1차 시제품의 수동 보정. 평지 근처에서는 맞지만(왼쪽), 거리가 멀어지는 하향식 계단에서는 어긋난다(오른쪽). 탐구 보고서 그림 92, 93의 원본 사진.</sub>
 </p>
 
@@ -188,8 +188,8 @@ K_p = | fx  0  cx |
 ### 4.4 캘리브레이션 구현 (`tools/calibration/calibrate_projector.py`)
 
 <p align="center">
-  <img src="tools/calibration/calibration_pattern_1280x720.png" width="380" alt="빔프로젝터 캘리브레이션용 8×4 점 패턴">
-  <img src="docs/images/calibration_projected_dots.jpg" width="230" alt="천 위에 투사된 캘리브레이션 점 패턴과 구버전 장치">
+  <img src="tools/calibration/calibration_pattern_1280x720.png" height="300" alt="빔프로젝터 캘리브레이션용 8×4 점 패턴">
+  <img src="docs/images/calibration_projected_dots.jpg" height="300" alt="천 위에 투사된 캘리브레이션 점 패턴과 구버전 장치">
   <br><sub>왼쪽: 투사하는 점 패턴 (1280×720). 오른쪽: 구버전 장치로 패턴을 천 위에 쏜 모습.</sub>
 </p>
 
@@ -214,9 +214,9 @@ image_points = [(50, 50), (50, 100), (50, 150), (50, 200),
 | `Q` / `ESC` | 측정을 끝내고 캘리브레이션 계산 |
 
 <p align="center">
-  <img src="docs/images/calibration_tool_screen.png" width="380" alt="캘리브레이션 프로그램 화면: 컬러와 깊이 컬러맵을 겹친 영상 위에 기록한 점 목록">
-  <img src="docs/images/calibration_3d_scene.jpg" width="380" alt="입체 블록을 둔 환경에서 진행한 캘리브레이션 화면">
-  <br><sub>캘리브레이션 프로그램 화면 (탐구 보고서 그림 96, 97). 왼쪽 위에 기록한 점의 픽셀 좌표와 거리가 쌓인다. 오른쪽은 블록을 두고 점들이 여러 깊이에 맺히게 한 경우. 왼쪽은 원본을 찾지 못해 보고서에 들어간 작은 그림을 그대로 썼다.</sub>
+  <img src="docs/images/calibration_tool_screen.jpg" height="215" alt="캘리브레이션 프로그램 화면: 컬러와 깊이 컬러맵을 겹친 영상 위에 기록한 점 목록">
+  <img src="docs/images/calibration_3d_scene.jpg" height="215" alt="입체 블록을 둔 환경에서 진행한 캘리브레이션 화면">
+  <br><sub>캘리브레이션 프로그램 화면 (탐구 보고서 그림 96, 97). 왼쪽 위에 기록한 점의 픽셀 좌표와 거리가 쌓인다. 오른쪽은 블록을 두고 점들이 여러 깊이에 맺히게 한 경우.</sub>
 </p>
 
 십자선을 투사된 점 한가운데에 맞추고 Enter를 누르면 그 픽셀의 깊이를 읽어 3D로 역투영한다.
@@ -322,8 +322,8 @@ cv2.cuda.resize(gpu_canvas, (1280, 720))
 ### 5.1 구버전과 최종형
 
 <p align="center">
-  <img src="docs/images/old_device.jpg" width="340" alt="구버전: D435i와 빔프로젝터가 결합된 흰색과 초록색 몸체, 뒤에 검정 가방과 Jetson">
-  <img src="docs/images/device.jpg" width="250" alt="최종형: L515와 빔프로젝터 센서 헤드와 서보 틸트 베이스">
+  <img src="docs/images/old_device.jpg" height="460" alt="구버전: D435i와 빔프로젝터가 결합된 흰색과 초록색 몸체, 뒤에 검정 가방과 Jetson">
+  <img src="docs/images/device.jpg" height="460" alt="최종형: L515와 빔프로젝터 센서 헤드와 서보 틸트 베이스">
   <br><sub>왼쪽: 구버전 (5~6월, D435i, 초록 몸체와 검정 슬링백). 오른쪽: 최종형 (8월, L515, 서보 틸트 헤드).</sub>
 </p>
 
@@ -335,12 +335,12 @@ cv2.cuda.resize(gpu_canvas, (1280, 720))
 | 검출 | 깊이 윤곽선 (근거리) | 근거리 윤곽선 + 원거리 RANSAC |
 
 <p align="center">
-  <img src="docs/images/old_wearing.jpg" width="720" alt="구버전 착용 모습 정면, 측면, 계단에서 투사하는 모습">
+  <img src="docs/images/old_wearing.jpg" height="340" alt="구버전 착용 모습 정면, 측면, 계단에서 투사하는 모습">
   <br><sub>구버전 착용 모습. 센서 헤드를 벨트 앞에 달고 제어부는 가방에 넣었다. 오른쪽은 계단 앞에서 투사하는 장면.</sub>
 </p>
 
 <p align="center">
-  <img src="docs/images/wearing.jpg" width="720" alt="최종형 착용 모습 정면, 측면, 후면">
+  <img src="docs/images/wearing.jpg" height="340" alt="최종형 착용 모습 정면, 측면, 후면">
   <br><sub>최종형 착용 모습 (정면, 측면, 후면). 앞쪽이 센서 헤드, 허리 뒤쪽 파란 상자가 제어 박스다.</sub>
 </p>
 
@@ -352,7 +352,7 @@ cv2.cuda.resize(gpu_canvas, (1280, 720))
 | 메인 컴퓨터 | NVIDIA **Jetson Nano B01** (4GB) | 검출, 투영 연산, 영상 출력 | MAXN 전원 모드, 스왑 8GB |
 | 보조 MCU | Arduino **Uno** | 서보 제어, 모드 버튼 입력 | Jetson과 USB 시리얼 연결 |
 | 서보 모터 | **MG996R** ×2 | 센서 헤드 기울기 전환 | 축 양쪽에서 서로 반대 방향으로 구동 |
-| 빔프로젝터 | 초소형 LED 빔프로젝터 | 윤곽선 투사 | 초기형은 '저스', 후기형은 '제우스' 제품 (정확한 모델명 기록 없음). 초기형 최대 해상도 854×480 |
+| 빔프로젝터 | 초소형 LED 빔프로젝터 | 윤곽선 투사 | 초기형은 저스(ZUS) 제품으로, 캘리브레이션 사진(4.4) 속 상자에 'ZUS Beam'이 보인다. 후기형은 '제우스' 제품. 정확한 모델명 기록 없음. 초기형 최대 해상도 854×480 |
 | 전원(연산부) | Jetson 전용 UPS 모듈 + 18650 | Jetson 전원 | GPIO 헤더로 전원 공급. 셀 수는 4개로 기억 |
 | 전원(서보) | 18650 배터리 팩 (별도) | 서보 전원 | 2셀로 기억 |
 | 외장 | 3D 프린팅 PLA | 센서 헤드, 틸트 베이스, 벨트형 제어 박스 | 직접 설계 (`docs/cad`) |
@@ -377,8 +377,8 @@ cv2.cuda.resize(gpu_canvas, (1280, 720))
 ### 5.4 제어 박스
 
 <p align="center">
-  <img src="docs/images/control_box.jpg" width="330" alt="Jetson Nano, 18650 배터리, Arduino Uno가 들어간 제어 박스 내부">
-  <img src="docs/cad/control_box.png" width="360" alt="벨트형 제어 박스 CAD">
+  <img src="docs/images/control_box.jpg" height="330" alt="Jetson Nano, 18650 배터리, Arduino Uno가 들어간 제어 박스 내부">
+  <img src="docs/cad/control_box.png" height="330" alt="벨트형 제어 박스 CAD">
 </p>
 
 - Jetson 케이스에 아두이노, 서보 배터리, USB와 HDMI 케이블 공간을 더한 벨트형 상자다. Jetson 실측 크기는 가로 106 mm, 세로 78 mm, 방열판 포함 높이 73 mm다.
@@ -513,17 +513,17 @@ MPU6050의 가속도와 자이로를 칼만 필터(`Q_angle 0.001, Q_gyro 0.003,
 ### 7.2 원거리 모드: 장애물 밑동 표시
 
 <p align="center">
-  <img src="docs/images/far_mode_obstacle.jpg" width="250" alt="어두운 복도에서 기둥형 물체 밑동을 따라 그려진 빨간 선과 벽 밑 초록 선">
-  <img src="docs/images/far_mode_chair.jpg" width="250" alt="어두운 방에서 의자 다리와 책상 다리 밑동을 따라 그려진 선">
-  <img src="docs/images/stair_landing_far.jpg" width="250" alt="계단 시작 지점 바닥 경계를 따라 그려진 노란 선">
+  <img src="docs/images/far_mode_obstacle.jpg" height="440" alt="어두운 복도에서 기둥형 물체 밑동을 따라 그려진 빨간 선과 벽 밑 초록 선">
+  <img src="docs/images/far_mode_chair.jpg" height="440" alt="어두운 방에서 의자 다리와 책상 다리 밑동을 따라 그려진 선">
+  <img src="docs/images/stair_landing_far.jpg" height="440" alt="계단 시작 지점 바닥 경계를 따라 그려진 노란 선">
   <br><sub>반반 모드(2 m 기준, 가까우면 빨강)로 본 기둥과 의자 다리, 그리고 계단 시작 지점. 바닥에 닿는 경계만 한 줄로 그려진다.</sub>
 </p>
 
 ### 7.3 조명이 없는 환경
 
 <p align="center">
-  <img src="docs/images/dark_corner.jpg" width="250" alt="불 꺼진 공간에서 바닥 위 물체와 벽 모서리에 투사된 선">
-  <img src="docs/images/dark_chair.jpg" width="250" alt="불 꺼진 공간에서 의자 다리에 투사된 선">
+  <img src="docs/images/dark_corner.jpg" height="440" alt="불 꺼진 공간에서 바닥 위 물체와 벽 모서리에 투사된 선">
+  <img src="docs/images/dark_chair.jpg" height="440" alt="불 꺼진 공간에서 의자 다리에 투사된 선">
 </p>
 
 ### 7.4 정리
