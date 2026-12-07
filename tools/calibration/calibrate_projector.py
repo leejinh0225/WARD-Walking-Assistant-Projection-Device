@@ -13,7 +13,9 @@ import pickle
 # RealSense 파이프라인 설정
 pipeline = rs.pipeline()
 config = rs.config()
-config.enable_stream(rs.stream.depth, 320, 240, rs.format.z16, 30)
+# [수정] 원래 320×240이었다. 실행 코드(src/ward_main.py)는 320×240 내부 파라미터에 2를 곱해
+# 640×480 기준으로 역투영하므로, 캘리브레이션도 같은 좌표 규약으로 측정하도록 640×480으로 맞춘다.
+config.enable_stream(rs.stream.depth, 640, 480, rs.format.z16, 30)
 config.enable_stream(rs.stream.color, 640, 480, rs.format.bgr8, 30)  # 컬러 스트림 추가
 pipeline.start(config)
 
