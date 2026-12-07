@@ -84,7 +84,7 @@
 ## 3. 전체 동작 흐름
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Intel RealSense L515<br/>깊이 320×240 @30fps<br/>컬러 640×480 정렬"] --> B{"모드<br/>(아두이노 버튼)"}
     B -- "근거리, Pitch 0" --> C["깊이 → 8비트 영상<br/>양방향 필터(CUDA)<br/>Canny 윤곽선"]
     B -- "원거리, Pitch 1" --> D["전체 픽셀 3D 역투영<br/>RANSAC 바닥 평면 추정<br/>바닥 근처 장애물만 남김"]
@@ -132,7 +132,7 @@ flowchart LR
 ### 4.2 해법: 역투영과 투영의 두 단계
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["깊이 센서 픽셀 (u_c, v_c)<br/>+ 깊이 Z"] -->|"① 역투영<br/>깊이 센서 내부 파라미터"| B["3D 점 P<br/>(깊이 센서 좌표계, m)"]
     B -->|"② 좌표계 변환<br/>회전 R, 이동 t"| C["빔프로젝터 좌표계의 P'"]
     C -->|"③ 투영<br/>빔프로젝터 내부 행렬 K_p, 렌즈 왜곡"| D["빔프로젝터 픽셀 (u_p, v_p)<br/>424×240 캔버스"]
