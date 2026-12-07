@@ -215,7 +215,7 @@ image_points = [(50, 50), (50, 100), (50, 150), (50, 200),
 
 <p align="center">
   <img src="docs/images/calibration_tool_screen.jpg" height="215" alt="캘리브레이션 프로그램 화면: 컬러와 깊이 컬러맵을 겹친 영상 위에 기록한 점 목록">
-  <img src="docs/images/calibration_3d_scene.jpg" height="215" alt="입체 블록을 둔 환경에서 진행한 캘리브레이션 화면">
+  <img src="docs/images/calibration_scene_blocks.jpg" height="215" alt="입체 블록을 둔 환경에서 진행한 캘리브레이션 화면">
   <br><sub>캘리브레이션 프로그램 화면 (탐구 보고서 그림 96, 97). 왼쪽 위에 기록한 점의 픽셀 좌표와 거리가 쌓인다. 오른쪽은 블록을 두고 점들이 여러 깊이에 맺히게 한 경우.</sub>
 </p>
 
@@ -522,8 +522,8 @@ MPU6050의 가속도와 자이로를 칼만 필터(`Q_angle 0.001, Q_gyro 0.003,
 ### 7.3 조명이 없는 환경
 
 <p align="center">
-  <img src="docs/images/dark_corner.jpg" height="440" alt="불 꺼진 공간에서 바닥 위 물체와 벽 모서리에 투사된 선">
-  <img src="docs/images/dark_chair.jpg" height="440" alt="불 꺼진 공간에서 의자 다리에 투사된 선">
+  <img src="docs/images/dark_floor_corner.jpg" height="440" alt="불 꺼진 공간에서 바닥 위 물체와 벽 모서리에 투사된 선">
+  <img src="docs/images/dark_chair_legs.jpg" height="440" alt="불 꺼진 공간에서 의자 다리에 투사된 선">
 </p>
 
 ### 7.4 정리
